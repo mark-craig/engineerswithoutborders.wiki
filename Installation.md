@@ -1,0 +1,1 @@
+Installation should be as simple as running 'bundle install'. However, there may be issues installing gem dependencies if PostgreSQL or SQLite is not installed, since those are used for the production and test databases respectively.
